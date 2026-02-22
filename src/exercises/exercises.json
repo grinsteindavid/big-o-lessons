@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sum-of-two",
+    "title": "Sum of Two Numbers",
+    "description": "Write a function that returns the sum of two numbers.",
+    "difficulty": "Easy",
+    "functionName": "sum_of_two",
+    "starterCode": "def sum_of_two(a, b):\n    # Write your code here\n    pass\n",
+    "testCases": [
+      { "input": "[1, 2]", "output": "3" },
+      { "input": "[10, 20]", "output": "30" }
+    ]
+  },
+  {
+    "id": "find-max",
+    "title": "Find Maximum Value",
+    "description": "Write a function that returns the maximum value in a list of numbers.",
+    "difficulty": "Easy",
+    "functionName": "find_max",
+    "starterCode": "def find_max(arr):\n    # Write your code here\n    pass\n",
+    "testCases": [
+      { "input": "[[1, 5, 3, 9, 2]]", "output": "9" },
+      { "input": "[[-1, -5, -3, -9, -2]]", "output": "-1" }
+    ]
+  },
+  {
+    "id": "has-duplicates",
+    "title": "Check for Duplicates",
+    "description": "Write a function that returns True if a list contains any duplicate values, and False otherwise.",
+    "difficulty": "Medium",
+    "functionName": "has_duplicates",
+    "starterCode": "def has_duplicates(arr):\n    # Write your code here\n    pass\n",
+    "testCases": [
+      { "input": "[[1, 2, 3, 1]]", "output": "True" },
+      { "input": "[[1, 2, 3, 4]]", "output": "False" }
+    ]
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary Search",
+    "description": "Write a function that performs a binary search on a sorted list of numbers and returns the index of the target value. Return -1 if the target is not found.",
+    "difficulty": "Medium",
+    "functionName": "binary_search",
+    "starterCode": "def binary_search(arr, target):\n    # Write your code here\n    pass\n",
+    "testCases": [
+      { "input": "[[1, 2, 3, 4, 5, 6], 4]", "output": "3" },
+      { "input": "[[1, 2, 3, 4, 5, 6], 10]", "output": "-1" }
+    ]
+  }
+]
