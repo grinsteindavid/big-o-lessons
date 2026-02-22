@@ -9,6 +9,10 @@
     "testCases": [
       { "input": "[1, 2]", "output": "3" },
       { "input": "[10, 20]", "output": "30" }
+    ],
+    "tips": [
+      "This is a basic arithmetic operation.",
+      "In Python, you can use the + operator to add two numbers."
     ]
   },
   {
@@ -21,6 +25,11 @@
     "testCases": [
       { "input": "[[1, 5, 3, 9, 2]]", "output": "9" },
       { "input": "[[-1, -5, -3, -9, -2]]", "output": "-1" }
+    ],
+    "tips": [
+      "You can initialize a variable with the first element of the list.",
+      "Iterate through the list and update the variable if you find a larger number.",
+      "Python has a built-in max() function, but try implementing it with a loop first!"
     ]
   },
   {
@@ -33,6 +42,11 @@
     "testCases": [
       { "input": "[[1, 2, 3, 1]]", "output": "True" },
       { "input": "[[1, 2, 3, 4]]", "output": "False" }
+    ],
+    "tips": [
+      "A nested loop (O(n²)) is the simplest approach but slow.",
+      "Can you use a Set (O(n)) to keep track of seen elements?",
+      "Sorting the list first (O(n log n)) can also help you find duplicates easily."
     ]
   },
   {
@@ -45,6 +59,11 @@
     "testCases": [
       { "input": "[[1, 2, 3, 4, 5, 6], 4]", "output": "3" },
       { "input": "[[1, 2, 3, 4, 5, 6], 10]", "output": "-1" }
+    ],
+    "tips": [
+      "Remember that binary search only works on sorted lists.",
+      "Use two pointers, 'low' and 'high', to track the current search range.",
+      "In each step, calculate the 'mid' index and adjust 'low' or 'high' based on the comparison."
     ]
   }
 ]

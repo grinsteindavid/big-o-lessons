@@ -11,6 +11,7 @@ export default function ExerciseDetail() {
   const [output, setOutput] = useState<string>('')
   const [isLoading, setIsLoading] = useState<boolean>(true)
   const [isCompiling, setIsCompiling] = useState<boolean>(false)
+  const [showTips, setShowTips] = useState<boolean>(false)
 
   const exercise = exercises.find((e) => e.id === id)
 
@@ -95,6 +96,22 @@ print("\\n".join(results) + "\\n\\nOutput:\\n" + captured_output)
         <h1>{exercise.title}</h1>
         <p>{exercise.description}</p>
         <p>Difficulty: {exercise.difficulty}</p>
+      </div>
+
+      <div className="tips-section" style={{ marginTop: '20px' }}>
+        <button onClick={() => setShowTips(!showTips)} style={{ background: '#eee', color: '#333', border: '1px solid #ccc' }}>
+          {showTips ? 'Hide Tips' : 'Show Tips'}
+        </button>
+        {showTips && (
+          <div style={{ marginTop: '10px', padding: '15px', background: '#fff9c4', border: '1px solid #fbc02d', borderRadius: '4px' }}>
+            <h4 style={{ margin: '0 0 10px 0' }}>💡 Interview Tips</h4>
+            <ul style={{ margin: 0, paddingLeft: '20px' }}>
+              {exercise.tips?.map((tip: string, index: number) => (
+                <li key={index} style={{ marginBottom: '5px' }}>{tip}</li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
 
       <div className="editor-container" style={{ border: '1px solid #ccc', marginTop: '20px' }}>
