@@ -1,73 +1,72 @@
-# React + TypeScript + Vite
+# 🎓 AlgoUniversity: Big O & Python Trainer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, client-side web application designed to help developers master Big O notation and Python through hands-on exercises and expert-grade lessons, specifically tailored for technical interview preparation.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-   **Interactive Lessons:** Deep dives into O(1), O(n), O(log n), and O(n²) with space complexity analysis and "The Three Golden Rules" of Big O.
+-   **Modern Code Visualization:** VS Code-like code blocks with syntax highlighting and visual execution traces.
+-   **In-Browser Python Execution:** Run Python code directly in your browser using **Pyodide** (WebAssembly), no backend required!
+-   **Real-Time Exercise Runner:** Test your solutions against multiple test cases with immediate feedback and performance hints.
+-   **Interview Tips:** Integrated hints and strategies to help you optimize your code for real-world technical interviews.
+-   **Comprehensive Testing:** A robust suite of 11+ unit and integration tests verifying data integrity and UI behavior.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-   **Frontend:** React 19 (TypeScript) + Vite 8
+-   **Routing:** React Router 7
+-   **Styling:** Vanilla CSS
+-   **Markdown:** `react-markdown` + `react-syntax-highlighter`
+-   **Code Editor:** `@monaco-editor/react`
+-   **Python Engine:** `pyodide` (WASM)
+-   **Testing:** `vitest` + `react-testing-library`
 
-## Expanding the ESLint configuration
+## 📦 Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
+-   Node.js (LTS version)
+-   npm or pnpm
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Installation
+1.  Clone the repository.
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Running the App
+Start the development server:
+```bash
+npm run dev
+```
+Visit `http://localhost:5173` to start learning!
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🧪 Testing
+
+The project uses Vitest for fast, reliable testing.
+
+### Run all tests:
+```bash
+npm test
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Run tests in watch mode:
+```bash
+npx vitest
 ```
+
+## 📂 Project Structure
+
+-   `src/lessons/`: Markdown content and lesson metadata.
+-   `src/exercises/`: Exercise specifications, starter code, and test cases.
+-   `src/pages/`: Main application views (Home, Lessons, Exercises).
+-   `src/components/`: Reusable UI components.
+-   `src/utils/`: Pyodide loader and other helpers.
+-   `src/test/`: Comprehensive test suite.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to add more lessons or exercises to help others master Big O.
+
+---
+**Happy Coding! 🚀**
