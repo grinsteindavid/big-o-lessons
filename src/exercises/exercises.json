@@ -40,8 +40,8 @@
     "functionName": "has_duplicates",
     "starterCode": "def has_duplicates(arr):\n    # Write your code here\n    pass\n",
     "testCases": [
-      { "input": "[[1, 2, 3, 1]]", "output": "True" },
-      { "input": "[[1, 2, 3, 4]]", "output": "False" }
+      { "input": "[[1, 2, 3, 1]]", "output": "true" },
+      { "input": "[[1, 2, 3, 4]]", "output": "false" }
     ],
     "tips": [
       "A nested loop (O(n²)) is the simplest approach but slow.",

@@ -45,6 +45,9 @@ export default function ExerciseDetail() {
       const testCasesJson = JSON.stringify(exercise?.testCases);
       const functionName = exercise?.functionName;
 
+      // Inject the JSON safely into Pyodide
+      pyodide.globals.set('test_cases_json', testCasesJson);
+
       const testScript = `
 import sys
 import io
@@ -57,7 +60,7 @@ sys.stdout = io.StringIO()
 ${userCode}
 
 # Running test cases
-test_cases = json.loads('''${testCasesJson}''')
+test_cases = json.loads(test_cases_json)
 results = []
 try:
     for i, tc in enumerate(test_cases):
@@ -66,7 +69,8 @@ try:
         # Call the user function
         actual = ${functionName}(*inputs)
         
-        if str(actual) == str(expected) or actual == expected:
+        # Robust comparison
+        if actual == expected:
             results.append(f"Test {i + 1}: Passed")
         else:
             results.append(f"Test {i + 1}: Failed (Expected {expected}, got {actual})")
